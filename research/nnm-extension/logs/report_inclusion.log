@@ -1,0 +1,10 @@
+{
+  "run_id": "nnm_7668de116533bb9c",
+  "original_preamble_sha256": "3982ba60d7083259174e09caadee8fb00fcf2980112ce57b79d2750eb7730ccf",
+  "original_preamble": "/project/JinLab/TianyiW/STAT5200/report/preamble.tex",
+  "inclusion": "nnm/extension.tex",
+  "compiled_pages": 7,
+  "compilation_passes": 2,
+  "unresolved_references": 0,
+  "overfull_boxes": 0
+}

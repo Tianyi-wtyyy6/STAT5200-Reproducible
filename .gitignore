@@ -9,3 +9,7 @@
 .RData
 __pycache__/
 *.pyc
+
+# Scratch NNM runs from the experiment directory.
+/research/nnm-extension/runs/*
+!/research/nnm-extension/runs/prop99_final/

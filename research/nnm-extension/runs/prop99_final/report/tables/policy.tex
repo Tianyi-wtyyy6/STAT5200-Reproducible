@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{California sales and estimated policy gaps, in packs per person per year.}
+\label{tab:nnm-policy}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Estimator & Pre RMSPE & Post mean $\widehat Y(0)$ & Mean gap & 2000 gap \\
+\midrule
+Target-only NNM & 0.83 & 118.23 & -57.88 & -98.39 \\
+Size-based TL & 0.85 & 87.55 & -27.20 & -44.00 \\
+CV-weighted TL & 0.85 & 87.55 & -27.20 & -44.00 \\
+Outcome SCM & 1.66 & 79.86 & -19.51 & -26.60 \\
+DiD & 7.16 & 87.70 & -27.35 & -36.18 \\
+SCM (ADH) & 1.78 & 79.20 & -18.85 & -25.58 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize Pre-policy training covers 1970--1988. Post-policy averages cover 1989--2000. SCM (ADH) is the historical original-predictor specification.\end{minipage}
+\end{table}

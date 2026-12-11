@@ -1,0 +1,7 @@
+case_id,task,variant,method,origin,pre_n,pre_rmspe,post_n,mean_gap,gap_2000,reference_year,post_observed_mean,post_counterfactual_mean,eta,config_id,status,run_id
+"CA_main","policy","main","Target_NNM","extension",19,0.831148938284496,12,-57.8798960395749,-98.3947672637963,2000,60.3500000635783,118.229896103153,0,"NO_TRANSFER_w0.02_moff","success","nnm_7668de116533bb9c"
+"CA_main","policy","main","Size_TL","extension",19,0.854406683872052,12,-27.2013657495819,-43.9995959696456,2000,60.3500000635783,87.5513658131602,0.984126984126984,"SAMPLE_SIZE_w0.08_m0.02","success","nnm_7668de116533bb9c"
+"CA_main","policy","main","CV_TL","extension",19,0.854406683872052,12,-27.2013657495819,-43.9995959696456,2000,60.3500000635783,87.5513658131602,0.984126984126984,"SAMPLE_SIZE_w0.08_m0.02","success","nnm_7668de116533bb9c"
+"CA_main","policy","main","SCM_ADH","frozen historical reference",19,1.77938220492958,12,-18.8456107162918,-25.5849113437552,2000,60.3500000635783,79.1956107798701,NA,NA,"success","nnm_7668de116533bb9c"
+"CA_main","policy","main","SCM_OUTCOME","frozen outcome baseline",19,1.65640020692126,12,-19.5136297637481,-26.5966431678943,2000,60.3500000635783,79.8636298273264,NA,NA,"success","nnm_7668de116533bb9c"
+"CA_main","policy","main","DID","frozen outcome baseline",19,7.15720170677164,12,-27.3491110819308,-36.1752094152561,2000,60.3500000635783,87.6991111455091,NA,NA,"success","nnm_7668de116533bb9c"

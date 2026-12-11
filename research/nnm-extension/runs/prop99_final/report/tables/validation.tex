@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Independent validation against observed untreated sales.}
+\label{tab:nnm-validation}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Holdout & Estimator & Cases & Mean & Median & Pooled & MAE & Bias \\
+\midrule
+CA blocks & Target-only NNM & 2/2 & 15.43 & 15.43 & 15.79 & 13.59 & -13.59 \\
+CA blocks & Size-based TL & 2/2 & 1.47 & 1.47 & 1.48 & 1.23 & -0.88 \\
+CA blocks & CV-weighted TL & 2/2 & 1.48 & 1.48 & 1.49 & 1.24 & -0.89 \\
+CA blocks & Outcome SCM & 2/2 & 3.79 & 3.79 & 4.74 & 3.50 & -3.26 \\
+CA blocks & DiD & 2/2 & 9.68 & 9.68 & 9.71 & 9.61 & -9.61 \\
+Donor states & Target-only NNM & 38/38 & 32.50 & 30.12 & 37.75 & 30.53 & -30.47 \\
+Donor states & Size-based TL & 38/38 & 12.01 & 10.82 & 13.99 & 10.72 & -4.37 \\
+Donor states & CV-weighted TL & 38/38 & 11.33 & 10.43 & 12.96 & 10.02 & -4.90 \\
+Donor states & Outcome SCM & 38/38 & 10.10 & 8.07 & 12.34 & 8.96 & 0.30 \\
+Donor states & DiD & 38/38 & 14.09 & 11.90 & 18.30 & 13.16 & 0.00 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize Mean and median summarize case RMSE. Pooled RMSE, MAE and bias weight each held-out state-year equally. Bias is observed minus predicted, in packs per person per year.\end{minipage}
+\end{table}

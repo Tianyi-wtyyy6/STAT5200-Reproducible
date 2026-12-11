@@ -5,7 +5,7 @@
 > performed after extraction. No manuscript files or original Git history were
 > imported.
 
-# Reproducibility validation report
+# SCM and DiD reproducibility validation report
 
 ## Scope and tested revision
 
@@ -96,7 +96,4 @@ readable (points render gray). No claim of byte-identical graphics across fonts
 or platforms is made. The software version table intentionally differs from the
 historical one because some non-model R dependencies have different versions.
 
-The smoke fixture is synthetic and does not constitute a new empirical or
-simulation result. NNM/transfer-learning, Synthetic DiD and DiD-adjusted SCM remain
-unimplemented future work. No required empirical dataset or model code is missing
-for the three implemented specifications. The original manuscript repository was not changed during extraction.
+The synthetic smoke fixture checks the baseline software. The reported validation above covers the three SCM/DiD specifications. The later NNM study records its own numerical, leakage and held-out checks. [NNM verification record](../research/nnm-extension/runs/prop99_final/delivery_verification.json)

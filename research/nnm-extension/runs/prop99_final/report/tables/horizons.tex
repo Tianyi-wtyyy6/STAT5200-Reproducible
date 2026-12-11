@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Pseudo-state pooled RMSE by years since the pseudo-intervention.}
+\label{tab:nnm-horizons}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Estimator & Years 1--4 & Years 5--8 & Years 9--12 \\
+\midrule
+Target-only NNM & 23.41 & 37.86 & 47.90 \\
+Size-based TL & 9.92 & 13.68 & 17.36 \\
+CV-weighted TL & 9.63 & 12.48 & 15.99 \\
+Outcome SCM & 9.38 & 12.34 & 14.72 \\
+DiD & 17.28 & 18.71 & 18.88 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize Each cell summarizes 152 held-out state-years from the same 38 states. Units are packs per person per year.\end{minipage}
+\end{table}

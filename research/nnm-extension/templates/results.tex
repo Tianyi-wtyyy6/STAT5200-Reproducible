@@ -1,0 +1,25 @@
+\section{Results}
+\subsection{California policy estimates}
+California averaged @@obs@@ packs per person during 1989--2000. Size-based TL estimated untreated sales of @@cf@@, giving an average policy gap of @@att@@. CV selected the size-based branch, with an auxiliary share of @@eta@@\% and penalty ratios @@r1@@ and @@r2@@. The two transfer curves coincide in every year. DiD gives a similar average gap of @@did@@, although its 2000 gap is @@did_end@@ compared with @@tl_end@@ for TL. Outcome SCM and the original-predictor SCM reference yield average gaps of @@scm@@ and @@adh@@ (Table~\ref{tab:nnm-policy}).
+\input{\NNMpath/tables/policy.tex}
+
+The target-only fit tracks the pre-policy series closely, with training RMSPE @@target_pre@@. Its extrapolation then turns upward, passes the pre-policy mean of @@center@@ and reaches @@target_end@@ in 2000. Its average gap of @@target_att@@ is the most negative of the six estimates. Figures~\ref{fig:nnm-paths} and~\ref{fig:nnm-gaps} show when the trajectories diverge.
+\input{\NNMpath/figures/paths.tex}
+\input{\NNMpath/figures/gaps.tex}
+
+\subsection{Prediction on independently held-out untreated outcomes}
+Across the two nested California blocks, pooled RMSE was @@ca_size@@ for size-based TL and @@ca_cv@@ for CV-weighted TL, compared with @@ca_scm@@ for outcome SCM and @@ca_did@@ for DiD. On the @@cells@@ held-out state-years in the donor rotation, outcome SCM had the smallest pooled RMSE (@@ps_scm@@). CV-weighted TL (@@ps_cv@@) improved on size-based TL (@@ps_size@@) and DiD (@@ps_did@@). CV-weighted TL tended to overpredict, with a mean signed error of @@bias_cv@@ packs per person. Table~\ref{tab:nnm-validation} also gives mean and median case RMSE.
+\input{\NNMpath/tables/validation.tex}
+
+The paired results qualify the pooled improvement (Figure~\ref{fig:nnm-paired}). Relative to size-based TL, CV improved RMSE in @@cv_wins@@ states, increased it in @@cv_losses@@ and tied in @@cv_ties@@. @@topstates@@ contributed @@topshare@@\% of the gross squared-error reductions across states with a gain. Excluding these three leaves a net @@without_top@@ increase in squared error from adaptive weighting. Years 9--12 accounted for @@lateshare@@\% of the overall net squared-error gain. Relative to target-only, size-based transfer lowered state RMSE in @@fx_good@@ states and raised it in @@fx_bad@@. Adaptive transfer lowered it in @@ad_good@@ and raised it in @@ad_bad@@, with the increases in @@harm_states@@. These are paired descriptive counts on the same target years.
+\input{\NNMpath/figures/paired.tex}
+
+The target-only pooled RMSE rose from @@t_h1@@ in years 1--4 to @@t_h3@@ in years 9--12. In the last four years, its predictions averaged @@t_late_center@@ packs above the target's pre-policy mean, while observed sales averaged @@obs_late_center@@ packs below that mean. CV-weighted TL had RMSE @@cv_h1@@ and @@cv_h3@@ in the same two periods. Table~\ref{tab:nnm-horizons} gives all three horizons. The target correction reduced pooled pseudo-state RMSE from @@s1_size@@ to @@ps_size@@ for size-based TL and from @@s1_cv@@ to @@ps_cv@@ for CV-weighted TL. Its effect varied across states (Table~\ref{tab:nnm-stages}).
+
+\subsection{Observed treated sales under block masking}
+On the twelve held-out treated cells, size-based TL had pooled RMSE @@tr_size@@ and MAE @@ma_size@@. CV-weighted TL had RMSE @@tr_cv@@ and MAE @@ma_cv@@. The earliest block had the largest RMSE for both transfer fits (Table~\ref{tab:nnm-treated}). Target-only returned zero for every held-out cell, with RMSE @@tr_target@@. Its observed entries occupy a single row and leave each held-out column unsupported. Projection onto its observed coordinates preserves training fit and gives the row-vector nuclear-norm solution. The same geometry applies to the target residual in Stage~2, so all treated holdout predictions equal their Stage~1 values. Cross-state information in Stage~1 accounts for the reconstruction gain.
+\input{\NNMpath/tables/treated.tex}
+
+\subsection{California sensitivity analyses}
+Refitting from 1975 gave an adaptive mean gap of @@short@@, and the shorter Hankel row dimension ($L=@@smallL@@$) gave @@small@@. Removing @@dropped@@, the largest pre-policy outcome-SCM donor (weight @@donorwt@@), gave @@drop@@. Each variation retuned its fold-specific auxiliary weights and penalties. Table~\ref{tab:nnm-robustness} reports all three estimators and the terminal gaps.
+\FloatBarrier

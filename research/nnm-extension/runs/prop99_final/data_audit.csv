@@ -1,0 +1,12 @@
+check,value,expected,pass
+states,39,39,TRUE
+years,31,31,TRUE
+state_years,1209,1209,TRUE
+nonfinite_cigsale,0,0,TRUE
+California IDs,1,1,TRUE
+candidate controls,38,38,TRUE
+frozen row order,1,1,TRUE
+frozen column order,1,1,TRUE
+CSV vs RDS maximum sales difference,0,0,TRUE
+CSV vs raw maximum sales difference,0,0,TRUE
+balanced 1970-2000,1,1,TRUE

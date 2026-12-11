@@ -1,0 +1,36 @@
+author: Tianyi Wang
+baseline_run: run_2f629de521a827b8
+raw_sha256: a946d153e8faee62e6deba7a16db6f4c1251d9e56d5b41de7e79a593eb8110d9
+panel_file: data/processed/smoking_panel.csv
+reference_drive_folder: https://drive.google.com/drive/folders/1H56VpsyQd7uiO6esjzriflrYSUv8Z_7b
+archive_drive_folder: https://drive.google.com/drive/folders/14LHKQ1f6pRHv4T3mzgGfYlE0ajEfNmpJ
+target: California
+first_year: 1970
+last_year: 2000
+intervention: 1989
+ca_pre_blocks: [[1981,1984], [1985,1988]]
+prefix_threshold: 15
+minimum_prefix: 10
+long_block: 4
+short_block: 2
+treated_blocks: [[1989,1992], [1993,1996], [1997,2000]]
+treated_inner_block_size: 2
+treated_divisor: 100
+short_history_start: 1975
+small_L_divisor: 3
+donor_deletion_method: SCM_OUTCOME
+ratios: [0.02, 0.08, 0.32, 1.0]
+branches: ['NO_TRANSFER', '0.25', '0.50', '0.75', '0.90', '0.98', 'SAMPLE_SIZE']
+tie_relative_mse: 1.0e-8
+tie_rule: 'Within tolerance of minimum pooled MSE, smaller validation-count-weighted actual auxiliary fraction, then larger Stage 1 ratio, then larger Stage 2 ratio, then branch name.'
+pair_tie_rmse: 1.0e-6
+scale_fallback: 1.0
+solver:
+  absolute: 1.0e-6
+  relative: 1.0e-5
+  strict_absolute: 1.0e-8
+  strict_relative: 1.0e-7
+  max_iter: 4000
+  retry_max_iter: 20000
+  rho_rule: 'Median positive 2q/d, clipped to [1e-5,1]; normalized primal/dual residual balancing every 20 iterations, ratio 5, factor 2.'
+workers: 4

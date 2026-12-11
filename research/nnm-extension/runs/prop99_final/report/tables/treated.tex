@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Block reconstruction of observed California treated sales.}
+\label{tab:nnm-treated}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Estimator & 1989--92 & 1993--96 & 1997--00 & Pooled RMSE & Pooled MAE \\
+\midrule
+Target-only NNM & 74.36 & 58.32 & 48.96 & 61.45 & 60.35 \\
+Size-based TL & 18.42 & 4.25 & 5.96 & 11.44 & 8.69 \\
+CV-weighted TL & 19.58 & 4.25 & 7.56 & 12.37 & 9.68 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize The first three numeric columns are RMSEs for four-cell treated holdouts. Each outer fit observes the other eight treated cells. Units are packs per person per year.\end{minipage}
+\end{table}

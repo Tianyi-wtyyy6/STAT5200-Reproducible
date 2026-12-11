@@ -1,0 +1,57 @@
+2026-12-10T05:56:43Z Invocation --source-root|frozen_inputs|--out|fresh_build|--workers|2 
+[1] TRUE
+2026-12-10T05:56:55Z Begin california 
+2026-12-10T05:56:57Z CA_main success 1.41s  
+2026-12-10T05:56:58Z CA_pre_1 success 0.86s  
+2026-12-10T05:56:59Z CA_pre_2 success 0.95s  
+2026-12-10T05:56:59Z Begin pseudo 
+2026-12-10T05:57:00Z donor_Alabama success 1.07s  
+2026-12-10T05:57:00Z donor_Arkansas success 1.16s  
+2026-12-10T05:57:01Z donor_Colorado success 1.37s  
+2026-12-10T05:57:01Z donor_Connecticut success 1.29s  
+2026-12-10T05:57:03Z donor_Delaware success 1.40s  
+2026-12-10T05:57:03Z donor_Georgia success 1.27s  
+2026-12-10T05:57:04Z donor_Idaho success 1.39s  
+2026-12-10T05:57:04Z donor_Illinois success 1.32s  
+2026-12-10T05:57:05Z donor_Indiana success 1.20s  
+2026-12-10T05:57:05Z donor_Iowa success 1.17s  
+2026-12-10T05:57:07Z donor_Kansas success 1.24s  
+2026-12-10T05:57:07Z donor_Kentucky success 1.24s  
+2026-12-10T05:57:08Z donor_Louisiana success 1.15s  
+2026-12-10T05:57:08Z donor_Maine success 1.16s  
+2026-12-10T05:57:09Z donor_Minnesota success 1.38s  
+2026-12-10T05:57:09Z donor_Mississippi success 1.15s  
+2026-12-10T05:57:11Z donor_Missouri success 1.28s  
+2026-12-10T05:57:11Z donor_Montana success 1.52s  
+2026-12-10T05:57:12Z donor_Nebraska success 1.27s  
+2026-12-10T05:57:12Z donor_Nevada success 1.11s  
+2026-12-10T05:57:13Z donor_New_Hampshire success 1.51s  
+2026-12-10T05:57:13Z donor_New_Mexico success 1.40s  
+2026-12-10T05:57:15Z donor_North_Carolina success 1.20s  
+2026-12-10T05:57:15Z donor_North_Dakota success 1.21s  
+2026-12-10T05:57:16Z donor_Ohio success 1.29s  
+2026-12-10T05:57:16Z donor_Oklahoma success 1.25s  
+2026-12-10T05:57:17Z donor_Pennsylvania success 1.16s  
+2026-12-10T05:57:17Z donor_Rhode_Island success 1.25s  
+2026-12-10T05:57:19Z donor_South_Carolina success 1.05s  
+2026-12-10T05:57:19Z donor_South_Dakota success 1.41s  
+2026-12-10T05:57:20Z donor_Tennessee success 1.26s  
+2026-12-10T05:57:20Z donor_Texas success 1.26s  
+2026-12-10T05:57:21Z donor_Utah success 1.17s  
+2026-12-10T05:57:21Z donor_Vermont success 1.21s  
+2026-12-10T05:57:22Z donor_Virginia success 1.10s  
+2026-12-10T05:57:22Z donor_West_Virginia success 1.08s  
+2026-12-10T05:57:24Z donor_Wisconsin success 1.22s  
+2026-12-10T05:57:24Z donor_Wyoming success 1.23s  
+2026-12-10T05:57:24Z Begin treated 
+2026-12-10T05:57:26Z treated_1989 success 2.35s  
+2026-12-10T05:57:26Z treated_1993 success 2.27s  
+2026-12-10T05:57:28Z treated_1997 success 2.20s  
+2026-12-10T05:57:28Z Begin robustness 
+2026-12-10T05:57:29Z CA_short success 1.02s  
+2026-12-10T05:57:29Z CA_small_L success 1.12s  
+2026-12-10T05:57:31Z CA_drop_donor success 1.22s  
+2026-12-10T05:57:31Z Start numerical, support and sealed-label checks 
+2026-12-10T05:57:37Z Assemble case-matched baselines and independent evaluation tables 
+2026-12-10T05:57:39Z Generate English figures, tables and LaTeX fragments 
+2026-12-10T05:57:44Z Finished complete 

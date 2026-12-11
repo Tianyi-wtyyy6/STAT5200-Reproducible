@@ -1,4 +1,23 @@
-# Outputs and reference results
+# Results index
+
+## California Proposition 99 matrix completion extension
+
+The report, tables and diagnostics below come from run `nnm_7668de116533bb9c`. Policy gaps use observed minus estimated untreated sales, measured in packs per person per year. Prediction errors are evaluated on observed held-out cells. [English report](../research/nnm-extension/runs/prop99_final/report/standalone.pdf) · [中文实验说明](../docs/nnm-guide.zh-CN.md) · [All run files](../research/nnm-extension/runs/prop99_final/)
+
+| Question | Files |
+|---|---|
+| How large was the estimated California policy effect? | [Annual observed and counterfactual sales](../research/nnm-extension/runs/prop99_final/policy_annual_estimates.csv) · [Average and 2000 gaps by method](../research/nnm-extension/runs/prop99_final/policy_effect_summary.csv) · [Annual gap figure](../research/nnm-extension/runs/prop99_final/report/figures/gaps.pdf) |
+| How well did the methods predict untreated outcomes? | [California and pseudo-state predictions](../research/nnm-extension/runs/prop99_final/policy_validation_predictions.csv) · [Metrics](../research/nnm-extension/runs/prop99_final/policy_validation_metrics.csv) · [Coverage](../research/nnm-extension/runs/prop99_final/policy_evaluation_coverage.csv) · [Errors by horizon](../research/nnm-extension/runs/prop99_final/policy_validation_horizon.csv) |
+| Which states benefited from changing the transfer weight? | [Within-state method pairs](../research/nnm-extension/runs/prop99_final/pseudo_state_paired_rmse.csv) · [Win, loss and tie counts](../research/nnm-extension/runs/prop99_final/pseudo_paired_summary.csv) · [Paired error figure](../research/nnm-extension/runs/prop99_final/report/figures/paired.pdf) |
+| How did the second stage and the three sensitivity checks affect results? | [Stage comparison](../research/nnm-extension/runs/prop99_final/two_stage_policy_summary.csv) · [Sensitivity estimates](../research/nnm-extension/runs/prop99_final/policy_robustness_summary.csv) · [Prespecified donor deletion](../research/nnm-extension/runs/prop99_final/prespecified_donor_deletion.csv) |
+| How well could the methods reconstruct observed treated sales? | [Twelve held-out cells by method](../research/nnm-extension/runs/prop99_final/treated_observed_holdout_predictions.csv) · [Block and pooled errors](../research/nnm-extension/runs/prop99_final/treated_observed_holdout_metrics.csv) · [Stage comparison](../research/nnm-extension/runs/prop99_final/treated_two_stage_summary.csv) |
+| How were folds and hyperparameters selected? | [Observation masks](../research/nnm-extension/runs/prop99_final/fold_masks.csv) · [CV grid](../research/nnm-extension/runs/prop99_final/cv_grid.csv) · [Selected configurations](../research/nnm-extension/runs/prop99_final/selected_configurations.csv) · [Weights by fold](../research/nnm-extension/runs/prop99_final/selected_weights_by_fold.csv) |
+| Where are the fitted objects and solver records? | [All 47 checkpoints](../research/nnm-extension/runs/prop99_final/checkpoints/) · [Solver diagnostics](../research/nnm-extension/runs/prop99_final/fit_diagnostics.csv) · [Baseline matching audit](../research/nnm-extension/runs/prop99_final/baseline_match_audit.csv) · [Execution log](../research/nnm-extension/runs/prop99_final/execution.log) |
+| How can I trace a reported number or include the supplement? | [Source tables for reported values](../research/nnm-extension/runs/prop99_final/report/report_values.csv) · [LaTeX inclusion entry](../research/nnm-extension/runs/prop99_final/report/extension.tex) · [Figures](../research/nnm-extension/runs/prop99_final/report/figures/) · [Run manifest](../research/nnm-extension/runs/prop99_final/run_manifest.json) |
+
+## Original SCM and DiD results
+
+[Original run directory](../research/original/results/run_2f629de521a827b8/) · [Main comparison table](../research/original/results/run_2f629de521a827b8/T3_methods.csv) · [Validation table](../research/original/results/run_2f629de521a827b8/T4_validation.csv) · [Baseline reproduction instructions](../docs/SCM_DID_REPRODUCTION.md)
 
 `research/original/results/run_2f629de521a827b8/` is the immutable uploaded
 reference. Its logs and validation claims describe earlier executions, not a new

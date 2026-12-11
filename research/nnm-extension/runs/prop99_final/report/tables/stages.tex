@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Contribution of the target correction on held-out observations.}
+\label{tab:nnm-stages}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Task & Estimator & Stage 1 & Stages 1+2 & Lower / higher / tied \\
+\midrule
+CA pre-policy & Size-based TL & 20.56 & 1.48 & -- \\
+CA pre-policy & CV-weighted TL & 20.56 & 1.49 & -- \\
+Donor states & Size-based TL & 21.02 & 13.99 & 31 / 6 / 1 \\
+Donor states & CV-weighted TL & 19.46 & 12.96 & 30 / 4 / 4 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize RMSE is in packs per person per year. Counts compare corrected and first-stage RMSE within each pseudo-state.\end{minipage}
+\end{table}

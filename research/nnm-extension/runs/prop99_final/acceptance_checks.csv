@@ -1,0 +1,121 @@
+check,value,tolerance,status,detail
+Hankel adjoint,0,1e-12,pass,Inner products from independent summation
+Hankel extraction and units,0,1e-12,pass,Every anti-diagonal in original units
+Fully observed identity closed-form SVT,1.05963811947163e-07,2e-06,pass,"Equal cell weight, independently decomposed raw matrix"
+SVT zero certificate,0,1e-12,pass,All singular values below or at the zero threshold
+SVT diagonal threshold,2.38418579101563e-07,2e-06,pass,"Soft-thresholds (4,1) by 2"
+Identically zero b,0,0,pass,Certified deterministic zero with finite diagnostics
+Independent Hankel objective,7.81208431277491e-13,1e-06,pass,CVXPY/Clarabel compared with strict constrained ADMM
+Actual complete-case counts,0,1e-12,pass,California outer policy fit
+"Per-source and pooled Hessian, score and constant",1.77635683940025e-15,1e-11,pass,Raw concatenation vs individual mean losses weighted once by unequal n_g/n_w
+Size-based objective,8.88178419700125e-16,1e-09,pass,Direct raw concatenated normalized SSE plus the nuclear penalty
+Size-based fits,1.33226762955019e-15,1e-07,pass,Two independently formed objectives
+SAMPLE_SIZE nested estimator,5.99520433297585e-15,2e-07,pass,Independent concatenated two-stage refit vs selected fixed/adaptive common branch
+Stage 2 residual identities,0,1e-12,pass,Combined fit and target-residual losses
+Raw Stage 1 plus correction,5.6843418860808e-14,1e-10,pass,All saved successful selected predictions
+Mask CA_main,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights CA_main,1.11022302462516e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask CA_pre_1,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights CA_pre_1,1.11022302462516e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask CA_pre_2,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights CA_pre_2,0,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Alabama,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Alabama,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Arkansas,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Arkansas,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Colorado,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Colorado,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Connecticut,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Connecticut,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Delaware,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Delaware,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Georgia,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Georgia,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Idaho,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Idaho,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Illinois,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Illinois,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Indiana,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Indiana,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Iowa,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Iowa,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Kansas,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Kansas,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Kentucky,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Kentucky,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Louisiana,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Louisiana,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Maine,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Maine,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Minnesota,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Minnesota,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Mississippi,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Mississippi,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Missouri,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Missouri,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Montana,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Montana,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Nebraska,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Nebraska,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Nevada,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Nevada,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_New_Hampshire,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_New_Hampshire,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_New_Mexico,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_New_Mexico,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_North_Carolina,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_North_Carolina,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_North_Dakota,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_North_Dakota,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Ohio,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Ohio,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Oklahoma,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Oklahoma,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Pennsylvania,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Pennsylvania,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Rhode_Island,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Rhode_Island,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_South_Carolina,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_South_Carolina,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_South_Dakota,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_South_Dakota,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Tennessee,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Tennessee,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Texas,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Texas,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Utah,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Utah,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Vermont,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Vermont,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Virginia,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Virginia,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_West_Virginia,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_West_Virginia,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Wisconsin,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Wisconsin,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask donor_Wyoming,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights donor_Wyoming,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask treated_1989,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights treated_1989,1.11022302462516e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Unsupported treated columns treated_1989,0,1e-12,pass,Unstructured target-only predicts exactly zero in every held-out column
+Immutable Y0 pool treated_1989,0,0,pass,"All 12 observed treated cells excluded from auxiliary data, including inner and outer holdouts"
+Mask treated_1993,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights treated_1993,1.11022302462516e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Unsupported treated columns treated_1993,0,1e-12,pass,Unstructured target-only predicts exactly zero in every held-out column
+Immutable Y0 pool treated_1993,0,0,pass,"All 12 observed treated cells excluded from auxiliary data, including inner and outer holdouts"
+Mask treated_1997,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights treated_1997,1.11022302462516e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Unsupported treated columns treated_1997,0,1e-12,pass,Unstructured target-only predicts exactly zero in every held-out column
+Immutable Y0 pool treated_1997,0,0,pass,"All 12 observed treated cells excluded from auxiliary data, including inner and outer holdouts"
+Mask CA_short,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights CA_short,0,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask CA_small_L,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights CA_small_L,1.11022302462516e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Mask CA_drop_donor,0,0,pass,Target holdout is disjoint; clean donor cases exclude real California
+Source weights CA_drop_donor,2.22044604925031e-16,1e-12,pass,"Per-source nonnegativity, simplex and auxiliary pool sums on each fold"
+Sealed labels and reselected configurations CA_main,0,0,pass,"Finite replacement, full no-cache grid and refit, identical selected IDs and masks"
+"Sealed labels, grid scores and predictions CA_main",0,1e-10,pass,All raw-scale CV MSEs and final predictions
+Donor-blind NO_TRANSFER CA_main,0,1e-10,pass,"Perturbed donor values, a forbidden auxiliary argument, identical target-only tuning and raw predictions"
+Sealed labels and reselected configurations donor_Colorado,0,0,pass,"Finite replacement, full no-cache grid and refit, identical selected IDs and masks"
+"Sealed labels, grid scores and predictions donor_Colorado",0,1e-10,pass,All raw-scale CV MSEs and final predictions
+Donor-blind NO_TRANSFER donor_Colorado,0,1e-10,pass,"Perturbed donor values, a forbidden auxiliary argument, identical target-only tuning and raw predictions"

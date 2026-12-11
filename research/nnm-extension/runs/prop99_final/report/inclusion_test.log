@@ -1,0 +1,142 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./integration.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-05-04> (./preamble.tex
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/size11.clo))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/fontenc.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/inputenc.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/lm/lmodern.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/geometry/geometry.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics/keyval.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsmath/amstext.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/tools/longtable.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/tools/array.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics/graphicx.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics/graphics.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics/trig.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics-cfg/graphics.cf
+g)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics-def/pdftex.def)
+)) (/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/float/float.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/placeins/placeins.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/ifthen.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/tools/calc.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics-cfg/color.cfg))
+) (/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/pdfpages/pppdftex.def)
+)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/microtype/microtype.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/microtype/microtype-pdft
+ex.def)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/microtype/microtype.cfg)
+) (/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/natbib/natbib.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.
+sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/infwarerr/infwarerr.st
+y))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.st
+y)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/kvdefinekeys/kvdefinek
+eys.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/pdfescape/pdfescape.st
+y) (/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/letltxmacro/letltxmacro.
+sty) (/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/auxhook/auxhook.sty
+)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/kvoptions/kvoptions.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/etexcmds/etexcmds.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/hyperref/puenc.def)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/url/url.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/bitset/bitset.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/bigintcalc/bigintcalc.
+sty))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/rerunfilecheck/rerunfile
+check.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/uniquecounter/uniqueco
+unter.sty)))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/caption/caption.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/caption/caption3.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/caption/ltcaption.sty))
+(./generated/macros.tex))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/lm/t1lmr.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/l3backend/l3backend-pdft
+ex.def) (./integration.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/context/base/mkii/supp-pdf.mki
+i
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-ba
+se.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/latexconfig/epstopdf-sys
+.cfg))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/graphics/lscape.sty))
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/hyperref/nameref.sty
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/refcount/refcount.sty)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/generic/gettitlestring/gettitl
+estring.sty)) (./integration.out) (./integration.out)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/lm/omllmm.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/lm/omslmsy.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/lm/omxlmex.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/misc/appl/texlive-20220516/2022/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(./nnm/extension.tex (./nnm/methods.tex [1{/misc/appl/texlive-20220516/2022/tex
+mf-var/fonts/map/pdftex/updmap/pdftex.map}]) (./nnm/results.tex
+(./nnm/tables/policy.tex) (./nnm/figures/paths.tex) (./nnm/figures/gaps.tex)
+(./nnm/tables/validation.tex) [2] [3 <./nnm/figures/paths.pdf> <./nnm/figures/g
+aps.pdf>] (./nnm/figures/paired.tex) (./nnm/tables/treated.tex) [4] [5 <./nnm/f
+igures/paired.pdf>]) (./nnm/limitations.tex) (./nnm/diagnostics.tex
+(./nnm/tables/weights.tex) (./nnm/tables/stages.tex) (./nnm/tables/horizons.tex
+) (./nnm/tables/paired.tex) (./nnm/tables/robustness.tex) [6] [7]))
+(./integration.aux) ){/misc/appl/texlive-20220516/2022/texmf-dist/fonts/enc/dvi
+ps/lm/lm-rm.enc}{/misc/appl/texlive-20220516/2022/texmf-dist/fonts/enc/dvips/lm
+/lm-mathsy.enc}{/misc/appl/texlive-20220516/2022/texmf-dist/fonts/enc/dvips/lm/
+lm-ec.enc}{/misc/appl/texlive-20220516/2022/texmf-dist/fonts/enc/dvips/lm/lm-ma
+thex.enc}{/misc/appl/texlive-20220516/2022/texmf-dist/fonts/enc/dvips/lm/lm-mat
+hit.enc}</misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmbx
+10.pfb></misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmbx1
+2.pfb></misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmex10
+.pfb></misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmmi10.
+pfb></misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmmi8.pf
+b></misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmr10.pfb>
+</misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmr12.pfb></
+misc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmr17.pfb></mi
+sc/appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmr7.pfb></misc/
+appl/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmr8.pfb></misc/app
+l/texlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmr9.pfb></misc/appl/t
+exlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></misc/appl/te
+xlive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></misc/appl/texl
+ive-20220516/2022/texmf-dist/fonts/type1/public/lm/lmsy8.pfb>
+Output written on integration.pdf (7 pages, 290361 bytes).
+Transcript written on integration.log.

@@ -1,0 +1,21 @@
+{
+  "run_id": "nnm_7668de116533bb9c",
+  "checks": {
+    "frozen input bytes": "pass",
+    "47 case checkpoints": "pass",
+    "outer and inner masks": "pass",
+    "candidate-by-fold raw SSE": "pass",
+    "independently reselected whole configurations": "pass",
+    "optimizer statuses and residual thresholds": "pass",
+    "policy gaps, original scales and baseline identities": "pass",
+    "untreated holdouts and all method intersections": "pass",
+    "separate treated-cell reconstruction and zero support": "pass",
+    "report references and table-number provenance": "pass"
+  },
+  "solver_retries_recovered": 4,
+  "planned_cases": 47,
+  "matched_baseline_specs": 83,
+  "cv_fold_candidates": 9400,
+  "untreated_validation_state_years": 464,
+  "treated_validation_cells": 12
+}

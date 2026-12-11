@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{California sensitivity to history, Hankel dimension, and donor removal.}
+\label{tab:nnm-robustness}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\multicolumn{1}{c}{} & \multicolumn{3}{c}{Mean gap, 1989--2000} & \multicolumn{3}{c}{2000 gap} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Specification & Target & Size TL & CV TL & Target & Size TL & CV TL \\
+\midrule
+Full history & -57.88 & -27.20 & -27.20 & -98.39 & -44.00 & -44.00 \\
+1975 start & -55.24 & -32.57 & -32.61 & -80.48 & -45.28 & -45.31 \\
+Smaller $L$ & -54.49 & -32.59 & -32.59 & -79.96 & -48.11 & -48.11 \\
+Drop Utah & -57.88 & -26.18 & -26.18 & -98.39 & -40.05 & -40.05 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize All values are observed minus counterfactual, in packs per person per year. Every row retunes all three estimators.\end{minipage}
+\end{table}

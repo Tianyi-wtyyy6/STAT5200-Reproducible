@@ -1,0 +1,10 @@
+method,planned_cells,successful_cells,case_id,task,target,common,reason,run_id
+"CV_TL",4,4,"treated_1989","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"Size_TL",4,4,"treated_1989","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"Target_NNM",4,4,"treated_1989","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"CV_TL",4,4,"treated_1993","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"Size_TL",4,4,"treated_1993","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"Target_NNM",4,4,"treated_1993","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"CV_TL",4,4,"treated_1997","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"Size_TL",4,4,"treated_1997","treated","California",TRUE,"","nnm_7668de116533bb9c"
+"Target_NNM",4,4,"treated_1997","treated","California",TRUE,"","nnm_7668de116533bb9c"

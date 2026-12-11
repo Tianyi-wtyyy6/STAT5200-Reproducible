@@ -1,0 +1,57 @@
+2026-12-10T05:49:09Z Invocation --source-root|../STAT5200/exports/reproducibility_2026-11-16/STAT5200_Reproducible|--out|runs/prop99_final 
+[1] TRUE
+2026-12-10T05:49:22Z Begin california 
+2026-12-10T05:49:22Z CA_main reused success 
+2026-12-10T05:49:22Z CA_pre_1 reused success 
+2026-12-10T05:49:22Z CA_pre_2 reused success 
+2026-12-10T05:49:22Z Begin pseudo 
+2026-12-10T05:49:22Z donor_Alabama reused success 
+2026-12-10T05:49:22Z donor_Arkansas reused success 
+2026-12-10T05:49:22Z donor_Colorado reused success 
+2026-12-10T05:49:22Z donor_Connecticut reused success 
+2026-12-10T05:49:22Z donor_Delaware reused success 
+2026-12-10T05:49:22Z donor_Georgia reused success 
+2026-12-10T05:49:22Z donor_Idaho reused success 
+2026-12-10T05:49:22Z donor_Illinois reused success 
+2026-12-10T05:49:22Z donor_Indiana reused success 
+2026-12-10T05:49:22Z donor_Iowa reused success 
+2026-12-10T05:49:22Z donor_Kansas reused success 
+2026-12-10T05:49:22Z donor_Kentucky reused success 
+2026-12-10T05:49:22Z donor_Louisiana reused success 
+2026-12-10T05:49:22Z donor_Maine reused success 
+2026-12-10T05:49:22Z donor_Minnesota reused success 
+2026-12-10T05:49:22Z donor_Mississippi reused success 
+2026-12-10T05:49:22Z donor_Missouri reused success 
+2026-12-10T05:49:22Z donor_Montana reused success 
+2026-12-10T05:49:22Z donor_Nebraska reused success 
+2026-12-10T05:49:22Z donor_Nevada reused success 
+2026-12-10T05:49:22Z donor_New_Hampshire reused success 
+2026-12-10T05:49:22Z donor_New_Mexico reused success 
+2026-12-10T05:49:22Z donor_North_Carolina reused success 
+2026-12-10T05:49:22Z donor_North_Dakota reused success 
+2026-12-10T05:49:22Z donor_Ohio reused success 
+2026-12-10T05:49:22Z donor_Oklahoma reused success 
+2026-12-10T05:49:22Z donor_Pennsylvania reused success 
+2026-12-10T05:49:22Z donor_Rhode_Island reused success 
+2026-12-10T05:49:22Z donor_South_Carolina reused success 
+2026-12-10T05:49:22Z donor_South_Dakota reused success 
+2026-12-10T05:49:22Z donor_Tennessee reused success 
+2026-12-10T05:49:22Z donor_Texas reused success 
+2026-12-10T05:49:22Z donor_Utah reused success 
+2026-12-10T05:49:22Z donor_Vermont reused success 
+2026-12-10T05:49:22Z donor_Virginia reused success 
+2026-12-10T05:49:22Z donor_West_Virginia reused success 
+2026-12-10T05:49:22Z donor_Wisconsin reused success 
+2026-12-10T05:49:22Z donor_Wyoming reused success 
+2026-12-10T05:49:22Z Begin treated 
+2026-12-10T05:49:22Z treated_1989 reused success 
+2026-12-10T05:49:22Z treated_1993 reused success 
+2026-12-10T05:49:22Z treated_1997 reused success 
+2026-12-10T05:49:22Z Begin robustness 
+2026-12-10T05:49:23Z CA_short reused success 
+2026-12-10T05:49:23Z CA_small_L reused success 
+2026-12-10T05:49:23Z CA_drop_donor reused success 
+2026-12-10T05:49:23Z Start numerical, support and sealed-label checks 
+2026-12-10T05:49:31Z Assemble case-matched baselines and independent evaluation tables 
+2026-12-10T05:49:33Z Generate English figures, tables and LaTeX fragments 
+2026-12-10T05:49:40Z Finished complete 

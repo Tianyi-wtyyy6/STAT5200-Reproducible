@@ -1,4 +1,4 @@
-# Code inventory and result map
+# SCM and DiD code inventory and result map
 
 The uploaded package lives under `research/original/`, retaining its original
 layout and SHA256SUMS. Its numerical algorithms, seed (5200), optimization
@@ -42,11 +42,8 @@ The executable `figure_table_index.csv` supplies finer-grained figure-to-input
 mapping, including every-state supplemental figure. All listed R outputs are
 available through the root reproduction entry point.
 
-## Missing implementations / limits
+## Subsequent experiments
 
-No empirical implementation of the proposed NNM/transfer-learning extension,
-Synthetic DiD, or DiD-adjusted SCM is present. No original simulation study is
-included. The manuscript identifies these as future work. The added synthetic
-smoke fixture is a software check, not a substitute simulation experiment.
-The uploaded R pipeline now supplies the previously missing model-fitting code;
-old manuscript provenance statements describe the earlier document-only delivery.
+The December 2026 extension implements target-only, sample-size transfer and CV-weighted transfer estimators. It adds nested California holdouts, 38 pseudo-treated states and a separate treated-sales reconstruction. [NNM code and methods](../research/nnm-extension/README.md) · [Results index](../results/README.md)
+
+Synthetic DiD, DiD-adjusted SCM and a simulation study remain possibilities for future work. The baseline synthetic smoke fixture checks software behavior.

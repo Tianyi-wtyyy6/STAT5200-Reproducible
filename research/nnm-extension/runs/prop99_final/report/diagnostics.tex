@@ -1,0 +1,9 @@
+\section{Supplementary diagnostics}
+Table~\ref{tab:nnm-weights} shows how the two-block inner validation allocated weight between each pseudo-target and its 37 donors. A selected weight describes the relative loss given to the auxiliary observations. State-level gains also depend on the selected penalties and on the correction fitted to the resulting target residuals.
+The strict solver refits changed held-out predictions by at most 0.077 packs per person across the selected configurations. 4 first attempts reached the iteration limit and converged on the deterministic retry. All 47 planned cases completed. Every state and year required by the common outer comparisons was retained. The numerical audit checked the Hankel adjoint, the fully observed closed-form solution, the single-row support restriction, source weights, sealed labels, and the independent convex-program objective.
+\input{\NNMpath/tables/weights.tex}
+\input{\NNMpath/tables/stages.tex}
+\input{\NNMpath/tables/horizons.tex}
+\input{\NNMpath/tables/paired.tex}
+\input{\NNMpath/tables/robustness.tex}
+\FloatBarrier

@@ -1,0 +1,25 @@
+\section{Results}
+\subsection{California policy estimates}
+California averaged 60.35 packs per person during 1989--2000. Size-based TL estimated untreated sales of 87.55, giving an average policy gap of -27.20. CV selected the size-based branch, with an auxiliary share of 98.41\% and penalty ratios 0.08 and 0.02. The two transfer curves coincide in every year. DiD gives a similar average gap of -27.35, although its 2000 gap is -36.18 compared with -44.00 for TL. Outcome SCM and the original-predictor SCM reference yield average gaps of -19.51 and -18.85 (Table~\ref{tab:nnm-policy}).
+\input{\NNMpath/tables/policy.tex}
+
+The target-only fit tracks the pre-policy series closely, with training RMSPE 0.83. Its extrapolation then turns upward, passes the pre-policy mean of 116.21 and reaches 139.99 in 2000. Its average gap of -57.88 is the most negative of the six estimates. Figures~\ref{fig:nnm-paths} and~\ref{fig:nnm-gaps} show when the trajectories diverge.
+\input{\NNMpath/figures/paths.tex}
+\input{\NNMpath/figures/gaps.tex}
+
+\subsection{Prediction on independently held-out untreated outcomes}
+Across the two nested California blocks, pooled RMSE was 1.48 for size-based TL and 1.49 for CV-weighted TL, compared with 4.74 for outcome SCM and 9.71 for DiD. On the 456 held-out state-years in the donor rotation, outcome SCM had the smallest pooled RMSE (12.34). CV-weighted TL (12.96) improved on size-based TL (13.99) and DiD (18.30). CV-weighted TL tended to overpredict, with a mean signed error of -4.90 packs per person. Table~\ref{tab:nnm-validation} also gives mean and median case RMSE.
+\input{\NNMpath/tables/validation.tex}
+
+The paired results qualify the pooled improvement (Figure~\ref{fig:nnm-paired}). Relative to size-based TL, CV improved RMSE in 9 states, increased it in 19 and tied in 10. Kentucky, Georgia and Missouri contributed 98.1\% of the gross squared-error reductions across states with a gain. Excluding these three leaves a net 3543 increase in squared error from adaptive weighting. Years 9--12 accounted for 55.2\% of the overall net squared-error gain. Relative to target-only, size-based transfer lowered state RMSE in 32 states and raised it in 2. Adaptive transfer lowered it in 34 and raised it in 2, with the increases in Arkansas and Tennessee. These are paired descriptive counts on the same target years.
+\input{\NNMpath/figures/paired.tex}
+
+The target-only pooled RMSE rose from 23.41 in years 1--4 to 47.90 in years 9--12. In the last four years, its predictions averaged 7.96 packs above the target's pre-policy mean, while observed sales averaged 32.45 packs below that mean. CV-weighted TL had RMSE 9.63 and 15.99 in the same two periods. Table~\ref{tab:nnm-horizons} gives all three horizons. The target correction reduced pooled pseudo-state RMSE from 21.02 to 13.99 for size-based TL and from 19.46 to 12.96 for CV-weighted TL. Its effect varied across states (Table~\ref{tab:nnm-stages}).
+
+\subsection{Observed treated sales under block masking}
+On the twelve held-out treated cells, size-based TL had pooled RMSE 11.44 and MAE 8.69. CV-weighted TL had RMSE 12.37 and MAE 9.68. The earliest block had the largest RMSE for both transfer fits (Table~\ref{tab:nnm-treated}). Target-only returned zero for every held-out cell, with RMSE 61.45. Its observed entries occupy a single row and leave each held-out column unsupported. Projection onto its observed coordinates preserves training fit and gives the row-vector nuclear-norm solution. The same geometry applies to the target residual in Stage~2, so all treated holdout predictions equal their Stage~1 values. Cross-state information in Stage~1 accounts for the reconstruction gain.
+\input{\NNMpath/tables/treated.tex}
+
+\subsection{California sensitivity analyses}
+Refitting from 1975 gave an adaptive mean gap of -32.61, and the shorter Hankel row dimension ($L=10$) gave -32.59. Removing Utah, the largest pre-policy outcome-SCM donor (weight 0.394), gave -26.18. Each variation retuned its fold-specific auxiliary weights and penalties. Table~\ref{tab:nnm-robustness} reports all three estimators and the terminal gaps.
+\FloatBarrier

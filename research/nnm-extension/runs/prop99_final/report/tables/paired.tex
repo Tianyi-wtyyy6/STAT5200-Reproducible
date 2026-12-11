@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Paired pseudo-state comparisons using RMSE.}
+\label{tab:nnm-paired}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Estimator A & Estimator B & Mean A minus B & A wins & B wins & Ties \\
+\midrule
+Target-only NNM & Size-based TL & 20.49 & 2 & 32 & 4 \\
+Target-only NNM & CV-weighted TL & 21.17 & 2 & 34 & 2 \\
+Target-only NNM & Outcome SCM & 22.40 & 3 & 35 & 0 \\
+Target-only NNM & DiD & 18.41 & 7 & 31 & 0 \\
+Size-based TL & CV-weighted TL & 0.69 & 19 & 9 & 10 \\
+Size-based TL & Outcome SCM & 1.91 & 15 & 23 & 0 \\
+Size-based TL & DiD & -2.08 & 24 & 14 & 0 \\
+CV-weighted TL & Outcome SCM & 1.23 & 17 & 21 & 0 \\
+CV-weighted TL & DiD & -2.77 & 24 & 14 & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize A win means lower twelve-year RMSE for the named estimator. The first two rows compare transfer with its target-only counterpart.\end{minipage}
+\end{table}

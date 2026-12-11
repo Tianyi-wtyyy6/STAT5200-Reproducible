@@ -1,0 +1,4 @@
+# Preserve the exact bytes covered by each frozen SHA-256 manifest.
+research/original/** -text
+research/nnm-extension/** -text
+archives/**/*.zip binary

@@ -1,10 +1,8 @@
-# Standalone code package
+# Provenance of the original SCM and DiD package
 
-This repository was extracted into a new Git repository. Its root commit is
+The SCM and DiD package was extracted into a new Git repository in November 2026. Its root commit is
 `8338790bcc26d90060055e8a64f9780d6cb92ba9`; the manuscript repository's Git objects
-and history were not copied. It contains no manuscript LaTeX, article/slide PDFs,
-speaker notes, or Overleaf synchronization settings. PDFs under research/original
-are computational figures, and bibliography files there are software citations.
+and history were not copied. The original November distribution includes computational figures and software citations under `research/original/`. The December NNM supplement, its LaTeX fragments and its figures are archived separately. [English supplement](../research/nnm-extension/runs/prop99_final/report/standalone.pdf)
 
 The R entry point, synthetic smoke test, both environment definitions and all
 1,831 manifest-listed uploaded files remain byte-identical to the validated code
@@ -23,6 +21,4 @@ checked for manuscript files and common credential/private-key patterns.
 The standalone repository is:
 https://github.com/Tianyi-wtyyy6/STAT5200-Reproducible
 
-It is separate from the manuscript repository. Its default branch contains only
-this extracted computational package and its new history. Installation and
-reproduction commands are in the root README.
+The original package and the NNM extension share this standalone repository. Installation and reproduction instructions for each are linked from the [repository overview](../README.md).

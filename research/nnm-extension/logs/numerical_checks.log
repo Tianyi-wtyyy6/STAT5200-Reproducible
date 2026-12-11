@@ -1,0 +1,4 @@
+   status     N
+   <char> <int>
+1:   pass   120
+Empty data.table (0 rows and 5 cols): check,value,tolerance,status,detail
