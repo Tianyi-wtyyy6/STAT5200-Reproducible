@@ -97,3 +97,5 @@ or platforms is made. The software version table intentionally differs from the
 historical one because some non-model R dependencies have different versions.
 
 The synthetic smoke fixture checks the baseline software. The reported validation above covers the three SCM/DiD specifications. The later NNM study records its own numerical, leakage and held-out checks. [NNM verification record](../research/nnm-extension/runs/prop99_final/delivery_verification.json)
+
+The December GitHub checkout also passed the original nine-check smoke test during verification of the NNM publication. [Clean-checkout verification](validation/nnm-2026-12-10/README.md)

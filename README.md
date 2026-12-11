@@ -14,7 +14,7 @@ How much did cigarette sales in California change after Proposition 99 took effe
 | Executable code | [Run the baseline](scripts/reproduce.R) · [R models and experiments](research/original/R/) | [Run the extension](research/nnm-extension/run_nnm_extensions.R) · [R models and experiments](research/nnm-extension/R/) · [C++ solver](research/nnm-extension/src/solver.cpp) |
 | Data and provenance | [Data dictionary](data/README.md) · [Raw and processed data](research/original/data/) | [Frozen inputs and matched baseline tables](research/nnm-extension/frozen_inputs/) · [Input hashes](research/nnm-extension/runs/prop99_final/input_hashes.csv) |
 | Results | [Frozen baseline run](research/original/results/run_2f629de521a827b8/) | [Frozen extension run](research/nnm-extension/runs/prop99_final/) · [Figures and LaTeX report](research/nnm-extension/runs/prop99_final/report/) |
-| Validation | [Baseline validation report](docs/VALIDATION.md) | [Acceptance checks](research/nnm-extension/runs/prop99_final/acceptance_checks.csv) · [Case-by-case reproduction](research/nnm-extension/runs/prop99_final/fresh_reproduction.csv) |
+| Validation | [Baseline validation report](docs/VALIDATION.md) | [Acceptance checks](research/nnm-extension/runs/prop99_final/acceptance_checks.csv) · [Fresh GitHub checkout and 47 refits](docs/validation/nnm-2026-12-10/README.md) |
 
 ## California estimates and held-out predictions
 

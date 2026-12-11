@@ -1,0 +1,3 @@
+Verified 1831 original SCM/DiD files against SHA256SUMS.
+Verified ZIP c67b54ff7e7b96a3ef25e3542d353e333887bd92721eff31395151923b7c9de4 and all 193 unpacked experiment files.
+Verified that all 26 frozen inputs match their SCM/DiD originals.

@@ -1,0 +1,128 @@
+{
+  "run_id": "nnm_7668de116533bb9c",
+  "fingerprint": "7668de116533bb9c4b3e717e7a0a087977fb813a6f1965efe8c7bb8bda6dd34b",
+  "author": "Tianyi Wang",
+  "started_utc": "2026-12-11T01:54:41Z",
+  "source_root": "/tmp/stat5200-github-validation.EnGKBj1j/checkout/research/nnm-extension/frozen_inputs",
+  "output_root": "/tmp/stat5200-github-validation.EnGKBj1j/checkout/results/runs/nnm",
+  "extension_root": "/tmp/stat5200-github-validation.EnGKBj1j/checkout/research/nnm-extension",
+  "baseline_run": "run_2f629de521a827b8",
+  "drive_root": "https://drive.google.com/drive/folders/1H56VpsyQd7uiO6esjzriflrYSUv8Z_7b",
+  "drive_archive": "https://drive.google.com/drive/folders/14LHKQ1f6pRHv4T3mzgGfYlE0ajEfNmpJ",
+  "data_source": "data/processed/smoking_panel.csv",
+  "data_sha256": "4c568da87dfedde7c44b296688cb8ecf1f91ad1b22c95256acf1b38a9749f902",
+  "raw_sha256": "a946d153e8faee62e6deba7a16db6f4c1251d9e56d5b41de7e79a593eb8110d9",
+  "baseline_policy": "Import only individual case/methods that pass the frozen registry, pool, outcome and year audit",
+  "methods_source": "Equations (4.2)-(4.5) and Algorithm 2 as specified in the supplied experiment brief",
+  "r": "R version 4.5.2 (2025-10-31)",
+  "dependencies": {
+    "Rcpp": "1.1.2",
+    "RcppArmadillo": "15.2.3.1",
+    "data.table": "1.18.0",
+    "yaml": "2.3.12",
+    "digest": "0.6.39",
+    "jsonlite": "2.0.0",
+    "ggplot2": "4.0.1"
+  },
+  "core_file_hashes": {
+    "run_nnm_extensions.R": "3f04730827e459384976899b765a31dfc2df53e1a3eb6648d0fc2adfa6844187",
+    "config/experiment.yml": "80f826ffdb89aba41089dd8f54f9be321af3f3753210eadf50aabb6e46fe0c68",
+    "R/design.R": "6f23eb507e9453599494cb960697fedd3f133625696da5ec8b89b71c739d99a4",
+    "R/fit.R": "cd523e1e939a920566d564e8caccaeaf4b6264e31bce52018c724c3f1f545fa9",
+    "src/solver.cpp": "9de30fb04b8ffbd4ed6a4fa8a081fbf8799988cb7f5fcad48e6eb65306c4509e"
+  },
+  "config": {
+    "author": "Tianyi Wang",
+    "baseline_run": "run_2f629de521a827b8",
+    "raw_sha256": "a946d153e8faee62e6deba7a16db6f4c1251d9e56d5b41de7e79a593eb8110d9",
+    "panel_file": "data/processed/smoking_panel.csv",
+    "reference_drive_folder": "https://drive.google.com/drive/folders/1H56VpsyQd7uiO6esjzriflrYSUv8Z_7b",
+    "archive_drive_folder": "https://drive.google.com/drive/folders/14LHKQ1f6pRHv4T3mzgGfYlE0ajEfNmpJ",
+    "target": "California",
+    "first_year": 1970,
+    "last_year": 2000,
+    "intervention": 1989,
+    "ca_pre_blocks": [
+      [1981, 1984],
+      [1985, 1988]
+    ],
+    "prefix_threshold": 15,
+    "minimum_prefix": 10,
+    "long_block": 4,
+    "short_block": 2,
+    "treated_blocks": [
+      [1989, 1992],
+      [1993, 1996],
+      [1997, 2000]
+    ],
+    "treated_inner_block_size": 2,
+    "treated_divisor": 100,
+    "short_history_start": 1975,
+    "small_L_divisor": 3,
+    "donor_deletion_method": "SCM_OUTCOME",
+    "ratios": [0.02, 0.080000000000000002, 0.32000000000000001, 1],
+    "branches": ["NO_TRANSFER", "0.25", "0.50", "0.75", "0.90", "0.98", "SAMPLE_SIZE"],
+    "tie_relative_mse": 1e-08,
+    "tie_rule": "Within tolerance of minimum pooled MSE, smaller validation-count-weighted actual auxiliary fraction, then larger Stage 1 ratio, then larger Stage 2 ratio, then branch name.",
+    "pair_tie_rmse": 9.9999999999999995e-07,
+    "scale_fallback": 1,
+    "solver": {
+      "absolute": 9.9999999999999995e-07,
+      "relative": 1.0000000000000001e-05,
+      "strict_absolute": 1e-08,
+      "strict_relative": 9.9999999999999995e-08,
+      "max_iter": 4000,
+      "retry_max_iter": 20000,
+      "rho_rule": "Median positive 2q/d, clipped to [1e-5,1]; normalized primal/dual residual balancing every 20 iterations, ratio 5, factor 2."
+    },
+    "workers": 4
+  },
+  "workers": 4,
+  "seed": 5200,
+  "stage": "complete",
+  "resume_unit": "one case, keyed by computation fingerprint",
+  "independent_solver": {
+    "python": "3.12.8 (main, Dec 17 2024, 10:27:35) [GCC 11.4.1 20231218 (Red Hat 11.4.1-3)]",
+    "numpy": "2.5.1",
+    "cvxpy": "1.6.6",
+    "clarabel": "0.11.1"
+  },
+  "report_environment": {
+    "ggplot2": "4.0.1",
+    "graphics": "R vector PDF (WinAnsi) and 300 dpi PNG",
+    "tex": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+    "compiled": true
+  },
+  "baseline_matches": {
+    "matched": 83
+  },
+  "finished_utc": "2026-12-11T01:55:41Z",
+  "checks": {
+    "pass": 120
+  },
+  "case_status": {
+    "success": 47
+  },
+  "delivery_code_sha256": {
+    "config/experiment.yml": "80f826ffdb89aba41089dd8f54f9be321af3f3753210eadf50aabb6e46fe0c68",
+    "R/checks.R": "19812463741ab83c836028089e27d3afa5dee46d1b69bfde0d0550cc3819d6e9",
+    "R/design.R": "6f23eb507e9453599494cb960697fedd3f133625696da5ec8b89b71c739d99a4",
+    "R/fit.R": "cd523e1e939a920566d564e8caccaeaf4b6264e31bce52018c724c3f1f545fa9",
+    "R/outputs.R": "5105b448fb0474bfc04247567c739600983bb378bfb75f3c1d3b8c22c14be8fe",
+    "R/report.R": "e4e34651f7ebc6bca90a21cd3dac86638662dedf57d72d8153e561c5b882ffb2",
+    "README.md": "7afc4a2218f0c8064204b47fb063a86646656fccd44e7acc3049b43a7e098171",
+    "run_nnm_extensions.R": "3f04730827e459384976899b765a31dfc2df53e1a3eb6648d0fc2adfa6844187",
+    "scripts/check_hankel.py": "ec0c7434d2582e8c8099571b4dba482c66749b479d6cba215f576b9260167e5f",
+    "scripts/check_report_inclusion.py": "c1dd2014670403512ea80e80bbe753129f93c7ce47a910374b4b1fb235ccaa2b",
+    "scripts/compare_runs.R": "9f720f74d92ed2dd35da40c85105eb51ed7930c808f8ae0397c2cff3c725e05d",
+    "scripts/package_delivery.py": "7b8434e87c54a44c305db2bf1bcfb07ad59cb3026f8b2633605fccadc2f41236",
+    "scripts/verify_delivery.py": "de71914cceaf877a684602033ac4c5998e7a05825011b6638d2e012eacc07456",
+    "src/solver.cpp": "9de30fb04b8ffbd4ed6a4fa8a081fbf8799988cb7f5fcad48e6eb65306c4509e",
+    "templates/diagnostics.tex": "681f064b60897f2f781f85fbc310f1c36708d35f920360eadae2454e40830664",
+    "templates/extension.tex": "a5d42abe8be6abbc587ce9c81ba3a89f2716757573f1475ddfb2d9f0bdda3782",
+    "templates/limitations.tex": "43822b510ece9dfd543f3a911a9de80f68f8d1abcca1bbc137bb55a0ed22147f",
+    "templates/methods.tex": "8fee8c8758074e079dee70165c0ffd35f509b481abe74ab2b1937be70d41d014",
+    "templates/results.tex": "7671fa55ac54eca84ea227516a22ad4556f0f1b8a14c5e718bf18ea710258cda",
+    "templates/standalone.tex": "9a0a002b9539e2f5821cbf95bce3774803b1a7b5553bf742e7153ef106761484"
+  }
+}

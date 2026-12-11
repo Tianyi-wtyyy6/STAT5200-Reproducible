@@ -1,0 +1,66 @@
+path,comparison,status
+acceptance_checks.csv,byte equality,pass
+adaptive_gain_by_state.csv,byte equality,pass
+adaptive_gain_by_year.csv,byte equality,pass
+adaptive_paired_cell_errors.csv,byte equality,pass
+baseline_T4_crosscheck.csv,byte equality,pass
+baseline_match_audit.csv,byte equality,pass
+case_registry.csv,byte equality,pass
+case_status.csv,case records excluding execution times,pass
+cv_cell_predictions.csv,byte equality,pass
+cv_grid.csv,byte equality,pass
+cv_pooled_candidates.csv,byte equality,pass
+data_audit.csv,byte equality,pass
+fit_diagnostics.csv,byte equality,pass
+fold_masks.csv,byte equality,pass
+input_hashes.csv,byte equality,pass
+policy_annual_estimates.csv,byte equality,pass
+policy_effect_summary.csv,byte equality,pass
+policy_evaluation_coverage.csv,byte equality,pass
+policy_robustness_annual.csv,byte equality,pass
+policy_robustness_summary.csv,byte equality,pass
+policy_validation_case_metrics.csv,byte equality,pass
+policy_validation_horizon.csv,byte equality,pass
+policy_validation_metrics.csv,byte equality,pass
+policy_validation_predictions.csv,byte equality,pass
+prespecified_donor_deletion.csv,byte equality,pass
+pseudo_paired_summary.csv,byte equality,pass
+pseudo_state_paired_rmse.csv,byte equality,pass
+pseudo_year_metrics.csv,byte equality,pass
+report/diagnostics.tex,byte equality,pass
+report/extension.tex,byte equality,pass
+report/figures/gaps.pdf,rendered pages and extracted text,pass
+report/figures/gaps.png,pixel equality,pass
+report/figures/gaps.tex,byte equality,pass
+report/figures/paired.pdf,rendered pages and extracted text,pass
+report/figures/paired.png,pixel equality,pass
+report/figures/paired.tex,byte equality,pass
+report/figures/paths.pdf,rendered pages and extracted text,pass
+report/figures/paths.png,pixel equality,pass
+report/figures/paths.tex,byte equality,pass
+report/limitations.tex,byte equality,pass
+report/methods.tex,byte equality,pass
+report/report_values.csv,byte equality,pass
+report/results.tex,byte equality,pass
+report/standalone.pdf,rendered pages and extracted text,pass
+report/standalone.tex,byte equality,pass
+report/tables/horizons.tex,byte equality,pass
+report/tables/paired.tex,byte equality,pass
+report/tables/policy.tex,byte equality,pass
+report/tables/robustness.tex,byte equality,pass
+report/tables/stages.tex,byte equality,pass
+report/tables/treated.tex,byte equality,pass
+report/tables/validation.tex,byte equality,pass
+report/tables/weights.tex,byte equality,pass
+selected_configurations.csv,byte equality,pass
+selected_weights_by_fold.csv,byte equality,pass
+source_weights.csv,byte equality,pass
+state_id_mapping.csv,byte equality,pass
+tolerance_sensitivity.csv,byte equality,pass
+treated_evaluation_coverage.csv,byte equality,pass
+treated_observed_holdout_metrics.csv,byte equality,pass
+treated_observed_holdout_predictions.csv,byte equality,pass
+treated_two_stage_case_metrics.csv,byte equality,pass
+treated_two_stage_summary.csv,byte equality,pass
+two_stage_policy_case_metrics.csv,byte equality,pass
+two_stage_policy_summary.csv,byte equality,pass
